@@ -3,8 +3,10 @@
 Proyecto en equipo del curso Programación Orientada a Objetos.
 
 ## Funcionalidades
-- Registrar clientes
-- Crear y consultar pedidos
+- Gestión de clientes: adicionar, buscar, modificar, eliminar y reportar
+- Gestión de productos
+- Registro de pedidos
+- Historial y reportes
 
 ## Tecnologías
 Java, Git y GitHub
@@ -16,7 +18,7 @@ Java, Git y GitHub
 ## Cómo ejecutarlo
 1. Clonar el repositorio.
 2. Importarlo en Eclipse.
-3. Ejecutar la clase principal (la que contiene el método `main`).
+3. Ejecutar la clase `VMain` del paquete `gui`.
 
 ## Equipo
 - Eduar Nicolas Fernandez Vargas Machuca
